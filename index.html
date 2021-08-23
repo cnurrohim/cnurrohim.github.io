@@ -82,11 +82,7 @@
 		color:  #fff;
 	}
 	
-	@media only screen and (max-width: 600px) {
-	 	.container{
-			width: 100%;
-		}
-	}
+
 
 	.container{
 		margin:0 auto;
@@ -142,6 +138,8 @@
 		margin-top: 10px;
 		
 	}
+
+	
 	.content .logos a{
 		margin-right: 10px;
 		font-size: 30px;
@@ -149,9 +147,10 @@
 		text-decoration: none;
 	}
 
-	.content .education h1{
+	.content .education h1,.portofolio h1{
 		margin-top: 0;
 		margin-bottom: 40px;
+		font-size: 25px;
 	}
 	.content .education {
 		margin-top: 80px;
@@ -167,6 +166,8 @@
 		margin-right: 20px;
 		float: left;
 	}
+	
+
 	.content .education .items{
 		font-family: OpenSans-Bold;
 		font-size: 15px;
@@ -180,6 +181,9 @@
 		top: 0;
 		margin-bottom: 10px;
 	}
+
+
+	
 
 	.portofolio{
 		margin-top:50px;
@@ -217,6 +221,71 @@
 	a.link{
 		font-size: 14px;
 		color: white;
+	}
+
+	@media only screen and (max-width: 768px) {
+	 	.container{
+			width: 100%;
+		}
+		.content{
+			margin-top: -250px;
+		}
+		.profile-img{
+			height: 500px;
+		}
+		.content .name{
+			font-size:  20px;
+		}
+		.content .domisili{
+			font-size:  15px;
+		}
+		.content{
+			padding: 30px;
+		}
+		.content .profesion{
+			font-size:  30px;
+		}
+		.content .logos a{
+			margin-right: 10px;
+			font-size: 15px;
+		}
+		.content .education h1,.portofolio h1{
+			margin-bottom: 20px;
+			font-size: 15px;
+		}
+		.content .education img{
+			width: 32px;
+			height: 32px;
+		}
+		.content .education .education-items{
+			height: 32px;
+			margin-bottom: 20px;
+		}
+		.content .education .items{
+			font-size: 7px;
+		}
+		.content .education .details{
+			font-size: 6px;
+		}
+		.portofolio{
+			margin-top:50px;
+			font-size: 7px;
+		}
+		.portofolio h3{
+			font-size: 6px;
+		}
+		.portofolio .splide, .splide__track{
+			width: 250px;
+			height: 150px;
+			margin-bottom: 0;
+		}
+		.app-desc{
+			margin-top: 20px;
+			width: 250px;
+		}
+		a.link{
+			font-size: 7px;
+		}
 	}
 </style>
 <body>
@@ -270,13 +339,13 @@
 					<div class="splide__track">
 						<ul class="splide__list">
 							<li class="splide__slide">
-								<img src="Public/img/portofolio/app6/2.png" width="100%" />
+								<img src="Public/img/portofolio/app6/2.png" />
 							</li>
 							<li class="splide__slide">
-								<img src="Public/img/portofolio/app6/1.png" width="100%" />
+								<img src="Public/img/portofolio/app6/1.png" />
 							</li>
 							<li class="splide__slide">
-								<img src="Public/img/portofolio/app6/3.png" width="100%" />
+								<img src="Public/img/portofolio/app6/3.png" />
 							</li>
 						</ul>
 					</div>
