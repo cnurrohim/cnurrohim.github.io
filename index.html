@@ -2,6 +2,7 @@
 <html>
 <head>
 	<title>Github Pages</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
 	<link href="Assets/css/all.css" rel="stylesheet">
 	<link rel="stylesheet" href="Assets/splide-2.4.21/dist/css/splide.min.css">
 	<script src="Assets/splide-2.4.21/dist/js/splide.min.js"></script>
@@ -74,7 +75,8 @@
 	*, *:before, *:after {
 	  box-sizing: border-box;
 	}
-	html, body{
+	
+	body{
 		margin: 0;
 		padding: 0;
 		background: #0e0e0e;
@@ -222,6 +224,69 @@
 		color: white;
 	}
 
+	@media only screen and (max-width: 768px) {
+	 	.container{
+			width: 100%;
+		}
+		.content{
+			margin-top: -250px;
+		}
+		.profile-img{
+			height: 500px;
+		}
+		.content .name{
+			font-size:  20px;
+		}
+		.content .domisili{
+			font-size:  15px;
+		}
+		.content{
+			padding: 30px;
+		}
+		.content .profesion{
+			font-size:  30px;
+		}
+		.content .logos a{
+			margin-right: 10px;
+			font-size: 15px;
+		}
+		.content .education h1,.portofolio h1{
+			margin-bottom: 20px;
+			font-size: 15px;
+		}
+		.content .education img{
+			width: 32px;
+			height: 32px;
+		}
+		.content .education .education-items{
+			height: 32px;
+			margin-bottom: 20px;
+		}
+		.content .education .items{
+			font-size: 7px;
+		}
+		.content .education .details{
+			font-size: 6px;
+		}
+		.portofolio{
+			margin-top:50px;
+			font-size: 7px;
+		}
+		.portofolio h3{
+			font-size: 6px;
+		}
+		.portofolio .splide, .splide__track{
+			width: 250px;
+			height: 150px;
+			margin-bottom: 0;
+		}
+		.app-desc{
+			margin-top: 20px;
+			width: 250px;
+		}
+		a.link{
+			font-size: 7px;
+		}
 	}
 </style>
 <body>
